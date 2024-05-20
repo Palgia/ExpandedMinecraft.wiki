@@ -35,4 +35,4 @@ on expanded minecraft giant craft:
       cancel event
 ```
 
-You can use ```event-player```, ```event-item``` which is the result and ```event-string``` which is the ID of the result.
+You can use ```event-player```, ```event-item``` which is the result and ```event-string``` which is the crafting ID of the result.
